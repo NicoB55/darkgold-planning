@@ -1,0 +1,10 @@
+# Planning NewsGuard pour Dark Gold - toutes les heures en UTC
+# Regles : Fed = 2 h avant la decision -> lendemain 9 h Paris (08:00 UTC)
+#          CPI / NFP / PCE / PPI = veille 18 h Paris (17:00 UTC) -> 2 h apres la publication
+# Format : UPDATED;date | MODE;NORMAL ou PAUSE | PAUSE;debut;fin;motif
+UPDATED;2026.11.22 21:30
+MODE;NORMAL
+PAUSE;2026.11.24 17:00;2026.11.25 15:30;PCE + PIB US (25 nov. 13:30 UTC)
+PAUSE;2026.12.03 17:00;2026.12.04 15:30;NFP novembre (4 dec. 13:30 UTC)
+PAUSE;2026.12.09 17:00;2026.12.10 15:30;Fed (9 dec. 19:00 UTC) + CPI novembre (10 dec. 13:30 UTC)
+PAUSE;2026.12.14 17:00;2026.12.15 15:30;PPI novembre (15 dec. 13:30 UTC)
