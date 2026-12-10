@@ -6,7 +6,7 @@
 # Horizon : au moins 4 semaines a partir de la date de mise a jour
 # Sources : federalreserve.gov (calendrier FOMC), bls.gov (NFP, CPI, PPI), bea.gov (PCE, PIB)
 # Format : UPDATED;date | MODE;NORMAL ou PAUSE | PAUSE;debut;fin;motif
-UPDATED;2026.12.09 05:45
+UPDATED;2026.12.10 05:39
 MODE;NORMAL
 PAUSE;2026.12.09 17:00;2026.12.10 15:30;Fed (9 dec. 19:00 UTC) + CPI novembre (10 dec. 13:30 UTC)
 PAUSE;2026.12.14 17:00;2026.12.15 15:30;PPI novembre (15 dec. 13:30 UTC)
@@ -15,3 +15,4 @@ PAUSE;2026.12.29 15:45;2026.12.30 20:00;Minutes FOMC de decembre (30 dec. 19:00 
 PAUSE;2027.01.07 17:00;2027.01.08 15:30;NFP decembre (8 janv. 13:30 UTC)
 PAUSE;2027.01.12 17:00;2027.01.13 15:30;CPI decembre (13 janv. 13:30 UTC)
 PAUSE;2027.01.13 17:00;2027.01.14 15:30;PPI decembre (14 janv. 13:30 UTC)
+PAUSE;2027.01.27 17:00;2027.01.28 15:30;Fed (27 janv. 19:00 UTC) + PCE decembre + PIB T4 estimation avancee (28 janv. 13:30 UTC)
